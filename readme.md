@@ -595,6 +595,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [ILLUGEN] - AI-powered text-to-sample engine. $
 - [LAIVE] $
 - [LatentScore Live] - Generate ambient music from text in the browser.
+- [Make Me Rap] - Turn a photo and custom lyrics into a 15-second beat-synced AI rap music video in the browser. $
 - [MemoTune] - Transform text or lyrics into full songs with AI vocals. $
 - [OBSIDIAN Neural] - Real-time AI loop generation VST3 plugin for live performance with MIDI triggering. $
 - [Omnizart] - Transcribe vocals, drums, chords, beats, and more.
@@ -604,6 +605,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 [ILLUGEN]: https://www.waves.com/illugen
 [LAIVE]: https://www.laive.io
 [LatentScore Live]: https://latentscore.com
+[Make Me Rap]: https://makemerap.com/
 [MemoTune]: https://memotune.com
 [OBSIDIAN Neural]: https://obsidian-neural.com
 [Omnizart]: https://github.com/Music-and-Culture-Technology-Lab/omnizart
