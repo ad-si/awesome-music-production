@@ -401,6 +401,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [beatboxer] - Simple drum machine.
 - [Binary Synth] - Binary file interpreter for audio synthesis.
 - [BlokDust] - Interactive music-making app to build synths and sounds.
+- [BPM Tap Counter] - Free in-browser BPM tap tempo and BPM-to-milliseconds delay calculator.
 - [CHIMERA] - Browser-based physical-modeling vocal synthesizer for speech, singing, and beatboxing.
 - [Chord Editor] - Edit chord diagrams for guitar, ukulele, and other fretted instruments.
 - [Chords] - Text based chord progression editor.
@@ -466,6 +467,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 [beatboxer]: https://sig.gy/beatboxer/
 [Binary Synth]: https://github.com/MaxAlyokhin/binary-synth
 [BlokDust]: https://github.com/blokdust/blokdust
+[BPM Tap Counter]: https://bpmtapcounter.com/
 [CHIMERA]: https://github.com/jamesondh/chimera-vocal-synth
 [Chord Editor]: https://github.com/newlandsvalley/chord-editor
 [Chords]: https://github.com/evashort/chords
