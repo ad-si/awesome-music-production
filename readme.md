@@ -430,6 +430,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [Opusonix] - Collaborative planning and mix review platform for tracks and albums.
 - [Pata Tracker] - Browser-based chiptune tracker with PSG, FM, and sampler synthesis.
 - [Piano Genie] - Machine learning augmented piano app.
+- [PitchQuiz] - Free browser ear-training and sight-reading studio with Web Audio Grand Piano and virtual keyboard.
 - [Polska Metronome] - Metronome with irregular beats for Scandinavian folk music.
 - [QuasiMusic] - Quasiperiodic tilings of the plane as sound triggers.
 - [Qwerkey] - Keyboard tonnetz.
@@ -495,6 +496,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 [Opusonix]: https://opusonix.com
 [Pata Tracker]: https://pixwlk.itch.io/pata-tracker
 [Piano Genie]: https://magenta.tensorflow.org/pianogenie
+[PitchQuiz]: https://pitchquiz.com/
 [Polska Metronome]: https://github.com/newlandsvalley/purescript-polska-metronome
 [QuasiMusic]: https://www.gregegan.net/APPLETS/34/34.html
 [Qwerkey]: https://some1else.github.io/qwerkey/
