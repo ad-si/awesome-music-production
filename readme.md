@@ -556,6 +556,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 
 - [Amplitron] - Free, open-source real-time guitar amp simulator with 9 effects. C++17, cross-platform.
 - [Chordata] - A dummy chord-book for mandolin, ukulele and guitar.
+- [ChordName] - Free browser chord finder: name a chord from the piano keys or guitar frets you play, with audio and shareable links.
 - [Fretboard] - Online Guitar fretboard viewer to study scales and chords.
 - [Guitarix] - Virtual guitar amplifier for Linux running on JACK.
 - [GuitarToneAdapt] - Re-dial any famous song's amp and EQ settings for the exact guitar, amp, and pickups you own.
@@ -575,6 +576,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 
 [Amplitron]: https://github.com/sudip-mondal-2002/Amplitron
 [Chordata]: https://github.com/starenka/chordata
+[ChordName]: https://chordname.com/
 [Fretboard]: https://github.com/AlexMost/fretboard
 [Guitarix]: https://guitarix.org
 [GuitarToneAdapt]: https://guitartoneadapt.com
