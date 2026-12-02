@@ -454,6 +454,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [Tonalux] - Free browser-based audio tools: spectrum analyzer, plugin comparer, and media converter.
 - [Websynths] - Free browser-based microtonal midi instrument.
 - [WhatChord] - Real-time MIDI chord recognition with an explore mode for building chords.
+- [Key & BPM Finder](https://removebackgroundmusic.app/key-bpm-finder) - Free browser-based tool (also available as a 100% local [Chrome extension](https://chromewebstore.google.com/detail/bpm-key-finder-%E2%80%93-tap-temp/lpklajhjhmkibgkkegfblldapdmmkjmm)) to detect song BPM, musical key, and Camelot wheel code with Tap Tempo.
 
 [108]: https://martinwecke.de/108/
 [ABC Tutorial]: https://github.com/newlandsvalley/purescript-abc-tutorial
