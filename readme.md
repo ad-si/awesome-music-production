@@ -451,6 +451,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [The Audio Stuff Tools] - Free browser tools for mixing and studio setup: EQ ear training, online equalizer, tone generator, ABX blind test, and room mode and acoustic panel calculators.
 - [Vizz.fm] - Browser-based music visualizer with customizable scenes and savable presets.
 - [Web Theremin] - Browser-based theremin instrument.
+- [Webcam Synth] - Playable browser hand-gesture synthesizer powered by Web Audio API and local-only MediaPipe hand tracking.
 - [Tonalux] - Free browser-based audio tools: spectrum analyzer, plugin comparer, and media converter.
 - [Websynths] - Free browser-based microtonal midi instrument.
 - [WhatChord] - Real-time MIDI chord recognition with an explore mode for building chords.
@@ -516,6 +517,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 [Tonalux]: https://tonalux.org
 [Vizz.fm]: https://vizz.fm
 [Web Theremin]: https://hat-and-beard.itch.io/web-theremin
+[Webcam Synth]: https://webcamsynth.com/
 [Websynths]: https://www.websynths.com/
 [WhatChord]: https://whatchord.earthmanmuons.com/
 
