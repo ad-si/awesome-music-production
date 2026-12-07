@@ -347,6 +347,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [Spire] - iOS multitrack recording app with FX & mixing features.
 - [Transcribe!] - App to help transcribe recorded music. $
 - [Ultimate Vocal Remover] - AI-powered vocal remover.
+- [VolumeKeys] - Mac menu bar app that makes the volume keys work with audio interfaces and displays, with a monitor controller. $
 
 [1BITDRAGON]: https://1bitdragon.itch.io/1bitdragon
 [Agordejo]: https://laborejo.org/agordejo/
@@ -386,6 +387,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 [Spire]: https://apps.apple.com/us/app/spire-music-recorder-studio/id1013021109
 [Transcribe!]: https://www.seventhstring.com/xscribe/overview.html
 [Ultimate Vocal Remover]: https://ultimatevocalremover.com/
+[VolumeKeys]: https://www.volumekeys.app/
 
 
 ### Webapps
