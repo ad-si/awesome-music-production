@@ -435,6 +435,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [Qwerkey] - Keyboard tonnetz.
 - [Reactor] - Online DJ controller connected to SoundCloud.
 - [Repeater Orchestra] - An orchestra of repeaters which repeat the conductor.
+- [Rhythm Dictionary] - Interactive reference of 153 Latin, Brazilian, jazz, and funk grooves with step grid, notation, and looping playback.
 - [Roland 50 Studio] - Online playground with emulations of classic Roland devices.
 - [Scale Explorer] - Visual scale explorer.
 - [Share a Tune] - Play polyphonic ABC scores in the browser and share them.
@@ -500,6 +501,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 [Qwerkey]: https://some1else.github.io/qwerkey/
 [Reactor]: https://lukeandersen.github.io/reactor/
 [Repeater Orchestra]: https://codepen.io/barefootfunk/pen/ZWoLmo
+[Rhythm Dictionary]: https://rhythmdictionary.com
 [Roland 50 Studio]: https://roland50.studio
 [Scale Explorer]: https://www.frazierpianostudio.com/resources/scale-explorer/
 [Share a Tune]: https://github.com/newlandsvalley/share-a-tune
