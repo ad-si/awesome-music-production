@@ -401,6 +401,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [beatboxer] - Simple drum machine.
 - [Binary Synth] - Binary file interpreter for audio synthesis.
 - [BlokDust] - Interactive music-making app to build synths and sounds.
+- [SCloudConvert] - Browser-based SoundCloud to MP3 audio converter with no signup or installs.
 - [CHIMERA] - Browser-based physical-modeling vocal synthesizer for speech, singing, and beatboxing.
 - [Chord Editor] - Edit chord diagrams for guitar, ukulele, and other fretted instruments.
 - [Chords] - Text based chord progression editor.
@@ -916,3 +917,5 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 [Universal Music Translation Network]:
     https://research.facebook.com/publications/a-universal-music-translation-network/
 [VR Instruments]: https://doi.org/10.1162/COMJ_a_00372
+
+[SCloudConvert]: https://scloudconvert.com/
