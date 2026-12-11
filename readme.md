@@ -342,6 +342,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [Samplr] - Multi-touch music making app for iPad. $
 - [SeekMIDI] - Graphical multi channel MIDI sequencer.
 - [Seq24] - Minimal loop based midi sequencer.
+- [Sonari] - Gesture-played Mac instrument with built-in sounds and MIDI output. $
 - [Sonic Visualiser] - Visualize, analyze, and annotate music audio recordings.
 - [SpectralHarp] - Strum the sound spectrum to create strange sounds (VST3/AU/standalone).
 - [Spire] - iOS multitrack recording app with FX & mixing features.
@@ -381,6 +382,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 [Samplr]: http://samplr.net
 [SeekMIDI]: https://oldtechaa.github.io/SeekMIDI/
 [Seq24]: https://filter24.org/seq24/
+[Sonari]: https://playsonari.com/
 [Sonic Visualiser]: https://sonicvisualiser.org
 [SpectralHarp]: https://damikyu.itch.io/spectralharp
 [Spire]: https://apps.apple.com/us/app/spire-music-recorder-studio/id1013021109
