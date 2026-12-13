@@ -337,6 +337,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [Ossia Score] - Sequencer for audio-visual and interactive shows.
 - [Patroneo] - Simple pattern based midi sequencer.
 - [Polyphone] - A soundfont editor for quickly designing musical instruments.
+- [Radio Reviver] - Broadcast-restoration effect (VST3/AU/standalone) reproducing the station processing of Radio KER-O-SIN: warmth, wow and flutter, noise and crackle restoration, compressor and limiter.
 - [Reverie] - Desktop app that transforms audio files into evolving ambient textures and drones (macOS and Windows). $
 - [RollTab] - AI piano partner that continues your MIDI keyboard playing in real time with an on-device model (Apple platforms).
 - [Samplr] - Multi-touch music making app for iPad. $
@@ -377,6 +378,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 [Patroneo]: https://laborejo.org/patroneo/
 [Polyphone]: https://www.polyphone.io/
 [Reverie]: https://reverie.parallel-minds.studio
+[Radio Reviver]: https://github.com/SnowCat6/radio-ker-o-sin/blob/main/PLUGINS.md
 [RollTab]: https://apps.apple.com/us/app/rolltab/id6799679058
 [Samplr]: http://samplr.net
 [SeekMIDI]: https://oldtechaa.github.io/SeekMIDI/
@@ -598,6 +600,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [MemoTune] - Transform text or lyrics into full songs with AI vocals. $
 - [OBSIDIAN Neural] - Real-time AI loop generation VST3 plugin for live performance with MIDI triggering. $
 - [Omnizart] - Transcribe vocals, drums, chords, beats, and more.
+- [Radio KER-O-SIN] - Local generative radio for macOS: an on-device model writes songs from your lyrics and plays them as a continuous broadcast (SwiftUI, AU/VST3 chain, ICY/AAC/HLS streaming).
 - [Splash] - AI-powered music creation platform.
 - [Suno AI] - AI-powered music composition and production platform. $
 
@@ -607,6 +610,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 [MemoTune]: https://memotune.com
 [OBSIDIAN Neural]: https://obsidian-neural.com
 [Omnizart]: https://github.com/Music-and-Culture-Technology-Lab/omnizart
+[Radio KER-O-SIN]: https://github.com/SnowCat6/radio-ker-o-sin
 [Splash]: https://www.splashmusic.com
 [Suno AI]: https://suno.com/
 
