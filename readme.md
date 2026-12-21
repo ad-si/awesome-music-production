@@ -571,6 +571,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [Ukulele Chord Detector] - Website for identifying chords
     and showing notes on a fretboard.
 - [Ukulele Chord Finder]
+- [Ukulele Tuner] - Android app to tune a ukulele by microphone, with chord diagrams and beginner lessons. Works offline.
 - [Ukutabs] - Source for ukulele tabs, chords, tips, tools, guides
 
 [Amplitron]: https://github.com/sudip-mondal-2002/Amplitron
@@ -585,6 +586,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 [Ukulele Chord Detector]: https://ukealong.com/tool/chord-detector/
 [Ukulele Chord Finder]:
     https://www.frazierpianostudio.com/resources/ukulele-chord-finder/
+[Ukulele Tuner]: https://play.google.com/store/apps/details?id=com.play3rs.ukuleletuner
 [Ukutabs]: https://ukutabs.com
 
 
