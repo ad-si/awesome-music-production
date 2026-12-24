@@ -442,6 +442,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [Sononym] - Visual sample browser. $
 - [Splice] - Music creation and collaboration platform. $
 - [stagedings] - An UI and API for mididings
+- [SunoPull] - Browser-based audio post-production toolkit for AI and hybrid music: free 4D release-readiness analysis, streaming loudness & speaker check, zero-upload vocal/instrumental removal, 12-stem splitting, MIDI export, and cryptographic provenance verification.
 - [SuperCollider] - Platform for audio synthesis and algorithmic composition.
 - [Synth Time] - Simple synthesizer.
 - [Synthi-JS] - A JavaScript emulator of the legendary EMS Synthi A synthesizer.
@@ -506,6 +507,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 [Song Maker]: https://musiclab.chromeexperiments.com/Song-Maker/
 [Sononym]: https://www.sononym.net
 [Splice]: https://splice.com
+[SunoPull]: https://sunopull.com/vocal-remover?utm_source=github&utm_medium=awesome_music_production&utm_campaign=open_tools
 [SuperCollider]: https://supercollider.github.io
 [Synth Time]: https://codepen.io/mattgreenberg/pen/gPdqBb
 [Synthi-JS]: https://alexnisnevich.github.io/synthi-js/
