@@ -319,6 +319,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [Dragonfly Reverb] - Open source audio effects for Linux, macOS, and Windows.
 - [Fluajho] - Simple SF2 soundfont host and player for Linux.
 - [FreeEQ8] - Free, open-source 8-band parametric EQ plugin (VST3/AU) for macOS and Windows.
+- [GlueMaid Lite] - Free, open-source, zero-latency macro bus glue compressor (VST3/AU/Standalone) for macOS, Windows and Linux, with Smart Glue pattern adaptation and CRUSH parallel compression.
 - [Graillon] - Vocal pitch correction, formant shifting, and live voice changing plugin (VST3/AU/AAX/LV2). $
 - [Grip] - Hands-free voice & remote control for Ableton Live workflow. $
 - [IXI Programs] - Apps for creating musical instruments and environments.
@@ -358,6 +359,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 [Dragonfly Reverb]: https://github.com/michaelwillis/dragonfly-reverb
 [Fluajho]: https://laborejo.org/documentation/fluajho/english.html
 [FreeEQ8]: https://github.com/GareBear99/FreeEQ8
+[GlueMaid Lite]: https://github.com/GareBear99/GlueMaid
 [Graillon]: https://auburnsounds.itch.io/graillon
 [IXI Programs]: http://www.ixi-audio.net/content/software.html
 [Grip]: https://www.gripforlive.com/
