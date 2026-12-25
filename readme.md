@@ -343,6 +343,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [SeekMIDI] - Graphical multi channel MIDI sequencer.
 - [Seq24] - Minimal loop based midi sequencer.
 - [Sonic Visualiser] - Visualize, analyze, and annotate music audio recordings.
+- [SpaceMaid] - Free, open-source (MIT) spatial reverb plugin (VST3/AU/standalone) for macOS, currently in alpha.
 - [SpectralHarp] - Strum the sound spectrum to create strange sounds (VST3/AU/standalone).
 - [Spire] - iOS multitrack recording app with FX & mixing features.
 - [Transcribe!] - App to help transcribe recorded music. $
@@ -382,6 +383,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 [SeekMIDI]: https://oldtechaa.github.io/SeekMIDI/
 [Seq24]: https://filter24.org/seq24/
 [Sonic Visualiser]: https://sonicvisualiser.org
+[SpaceMaid]: https://garebear99.github.io/SpaceMaid/
 [SpectralHarp]: https://damikyu.itch.io/spectralharp
 [Spire]: https://apps.apple.com/us/app/spire-music-recorder-studio/id1013021109
 [Transcribe!]: https://www.seventhstring.com/xscribe/overview.html
