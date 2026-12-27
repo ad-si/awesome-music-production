@@ -345,6 +345,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [Sonic Visualiser] - Visualize, analyze, and annotate music audio recordings.
 - [SpectralHarp] - Strum the sound spectrum to create strange sounds (VST3/AU/standalone).
 - [Spire] - iOS multitrack recording app with FX & mixing features.
+- [StoreScore] - Open-source royalty-free background-music engine that composes original music on-device (browser and Android), offline with no account or subscription.
 - [Transcribe!] - App to help transcribe recorded music. $
 - [Ultimate Vocal Remover] - AI-powered vocal remover.
 
@@ -384,6 +385,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 [Sonic Visualiser]: https://sonicvisualiser.org
 [SpectralHarp]: https://damikyu.itch.io/spectralharp
 [Spire]: https://apps.apple.com/us/app/spire-music-recorder-studio/id1013021109
+[StoreScore]: https://github.com/office212/StoreScore
 [Transcribe!]: https://www.seventhstring.com/xscribe/overview.html
 [Ultimate Vocal Remover]: https://ultimatevocalremover.com/
 
