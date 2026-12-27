@@ -67,6 +67,7 @@ A curated list of software, hardware, and other resources to create music.
 - [MilkyTracker] - Open source, multi-platform music application
     in the tradition of Fasttracker II.
 - [Mixcraft] - DAW software for Windows. $
+- [Nigun Studio](https://github.com/office212/nigun-studio) - Open-source (MIT) Android DAW with multi-track recording, mixing and effects, working fully offline.
 - [Pro Tools] - Industry-standard DAW for recording, editing and mixing by Avid. $
 - [Radium] - Tracker-like music editor with additional GUI controls.
 - [Reaper] - Complete digital audio production app for Windows and macOS. $
