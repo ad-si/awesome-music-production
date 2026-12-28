@@ -598,6 +598,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 - [MemoTune] - Transform text or lyrics into full songs with AI vocals. $
 - [OBSIDIAN Neural] - Real-time AI loop generation VST3 plugin for live performance with MIDI triggering. $
 - [Omnizart] - Transcribe vocals, drums, chords, beats, and more.
+- [Phosphene] - Open-source offline Apple Silicon macOS studio generating 48 kHz vocal songs, speech, images, and video locally via Apple MLX (ACE Music V1 Flash and YuE2).
 - [Splash] - AI-powered music creation platform.
 - [Suno AI] - AI-powered music composition and production platform. $
 
@@ -607,6 +608,7 @@ Find more resources at [Awesome Livecoding] - A curated list of live coding lang
 [MemoTune]: https://memotune.com
 [OBSIDIAN Neural]: https://obsidian-neural.com
 [Omnizart]: https://github.com/Music-and-Culture-Technology-Lab/omnizart
+[Phosphene]: https://github.com/mrbizarro/Phosphene
 [Splash]: https://www.splashmusic.com
 [Suno AI]: https://suno.com/
 
